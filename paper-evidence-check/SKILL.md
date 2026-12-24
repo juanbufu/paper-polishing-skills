@@ -42,4 +42,4 @@ Report by severity using “location | issue | evidence/source | recommendation 
 
 [Prompt library: Alignment, Integrity, Results](https://drshahizan.github.io/polishing-ai/prompts.html), [M08](https://drshahizan.github.io/polishing-ai/modules/m08-references.html), and [reference checker and its limitations](https://drshahizan.github.io/polishing-ai/doi-checker.html). The lookup methods and verification statuses are additional execution guidance.
 
-[中文参考版](https://github.com/XingjianTian/paper-polishing-skills/blob/main/docs/zh-CN/paper-evidence-check.md)
+[中文参考版](https://github.com/juanbufu/paper-polishing-skills/blob/main/docs/zh-CN/paper-evidence-check.md)

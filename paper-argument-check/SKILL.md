@@ -29,4 +29,4 @@ Lead with the most consequential issues. Give the location, basis, and smallest 
 
 Adapted from W-04, Positioning, Novelty, Alignment, Introduction, and Literature in the [prompt library](https://drshahizan.github.io/polishing-ai/prompts.html), and [M07](https://drshahizan.github.io/polishing-ai/modules/m07-argument-contribution.html). These instructions reorganize and adapt the material; they are not a verbatim translation of the website.
 
-[中文参考版](https://github.com/XingjianTian/paper-polishing-skills/blob/main/docs/zh-CN/paper-argument-check.md)
+[中文参考版](https://github.com/juanbufu/paper-polishing-skills/blob/main/docs/zh-CN/paper-argument-check.md)

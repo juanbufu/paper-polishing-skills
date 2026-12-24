@@ -22,7 +22,7 @@
 每个文件夹都是独立技能，入口为 `SKILL.md`。可直接让支持读取文件的 AI 助手按相应文件执行；在 Codex 中，也可把选中的文件夹复制到个人技能目录。
 
 ```sh
-git clone https://github.com/XingjianTian/paper-polishing-skills.git
+git clone https://github.com/juanbufu/paper-polishing-skills.git
 cd paper-polishing-skills
 mkdir -p ~/.codex/skills
 cp -R paper-faithful-edit ~/.codex/skills/

@@ -37,4 +37,4 @@ Deliver only the requested checklist, cover letter, disclosure, or point-by-poin
 
 [Pre-submission checklist](https://drshahizan.github.io/polishing-ai/checklist.html), [response-letter guide](https://drshahizan.github.io/polishing-ai/response-letter.html), [disclosure generator](https://drshahizan.github.io/polishing-ai/disclosure.html), and [prompt library: Submission, Review, Revision](https://drshahizan.github.io/polishing-ai/prompts.html). The website's policy summaries do not replace current official journal policies.
 
-[中文参考版](https://github.com/XingjianTian/paper-polishing-skills/blob/main/docs/zh-CN/paper-submission-revision.md)
+[中文参考版](https://github.com/juanbufu/paper-polishing-skills/blob/main/docs/zh-CN/paper-submission-revision.md)

@@ -20,7 +20,7 @@ Four focused AI skills for academic writing: check arguments, edit faithfully, v
 Each folder is a standalone skill with a `SKILL.md` entry point. Ask a file-capable assistant to follow that file, or copy the skill you want into your Codex skills directory:
 
 ```sh
-git clone https://github.com/XingjianTian/paper-polishing-skills.git
+git clone https://github.com/juanbufu/paper-polishing-skills.git
 cd paper-polishing-skills
 mkdir -p ~/.codex/skills
 cp -R paper-faithful-edit ~/.codex/skills/

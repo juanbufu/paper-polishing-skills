@@ -32,4 +32,4 @@ Provide the edited text, with a few notes on consequential changes to meaning, t
 
 [Prompt library: W-01–W-03, Abstract, Discussion](https://drshahizan.github.io/polishing-ai/prompts.html), [abstract editing example](https://drshahizan.github.io/polishing-ai/example.html), and [common pitfalls](https://drshahizan.github.io/polishing-ai/pitfalls.html). The website's examples are fictional teaching material; do not adopt their numbers or citations as research facts.
 
-[中文参考版](https://github.com/XingjianTian/paper-polishing-skills/blob/main/docs/zh-CN/paper-faithful-edit.md)
+[中文参考版](https://github.com/juanbufu/paper-polishing-skills/blob/main/docs/zh-CN/paper-faithful-edit.md)
